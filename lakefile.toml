@@ -1,0 +1,10 @@
+name = "LevySHE"
+defaultTargets = ["LevySHE"]
+
+[[require]]
+name = "LevyIntegration"
+git = "https://github.com/JuanJimenez961/levy-integration-lean.git"
+rev = "c5bb211fa5742e239eef8abebff72242c91ed643" # v1.0.0
+
+[[lean_lib]]
+name = "LevySHE"

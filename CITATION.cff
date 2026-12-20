@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the software and include the release or commit you used."
+type: software
+title: "Uniqueness for the stochastic heat equation with Lévy white noise in Lean"
+authors:
+  - family-names: "Jiménez"
+    given-names: "Juan J."
+keywords:
+  - Lean
