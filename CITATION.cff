@@ -5,5 +5,8 @@ title: "Uniqueness for the stochastic heat equation with Lévy white noise in Le
 authors:
   - family-names: "Jiménez"
     given-names: "Juan J."
+version: "v1.0.0"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25457314"
 keywords:
   - Lean
